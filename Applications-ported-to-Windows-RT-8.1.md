@@ -36,7 +36,6 @@ If you want your application to be added to [the list of applications ported to 
 |QEdit HTML|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/QEditHtml/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/QEditHtml/src/htmledit_arm.7z)||
 |SciTE 3.0.01.01|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3585451&d=1450808355)||||
 |Vim 7.3|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3598871&d=1451928779)||||
-|WinVi 3.02|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3581151&d=1450457122)||||
 
 ## EMULATORS
 |App|D1|D2|Source|Info|
