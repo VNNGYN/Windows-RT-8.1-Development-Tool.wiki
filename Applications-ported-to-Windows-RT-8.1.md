@@ -68,7 +68,6 @@ If you want your application to be added to [the list of applications ported to 
 |Return to Castle Wolfenstein|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/RTCW/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/RTCW/src/RTCW-SP-GPL_arm.7z)||
 |ScummVM 1.7.0|[Download](https://forum.xda-developers.com/attachment.php?attachmentid=4437138&d=1520177089)||||
 |Stoopid Chess 0.7.0.0|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3658907&d=1456363111)||||
-|Tris 2.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3607809&d=1452620432)||||
 |Wolfenstein 3D|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Wolf3D/bin)||[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Wolf3D/src)||
 |Wolfenstein: Enemy Territory|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/WolfET/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/WolfET/src/Enemy-Territory-master_arm.7z)||
 
