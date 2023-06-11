@@ -66,7 +66,7 @@ If you want your application to be added to [the list of applications ported to 
 |Nethack 3.4.3|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3512861&d=1445342789)||||
 |PrBoom 2|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/prboom2/bin/prboom.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/prboom2/src/prboom2_arm.7z)||
 |Return to Castle Wolfenstein|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/RTCW/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/RTCW/src/RTCW-SP-GPL_arm.7z)||
-|ScummVM 1.7.0|[Download](https://forum.xda-developers.com/attachment.php?attachmentid=4437138&d=1520177089)|||Read the application information [here](https://forum.xda-developers.com/showpost.php?p=75770071&postcount=594).|
+|ScummVM 1.7.0|[Download](https://forum.xda-developers.com/attachment.php?attachmentid=4437138&d=1520177089)||||
 |Stoopid Chess 0.7.0.0|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3658907&d=1456363111)||||
 |Tris 2.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3607809&d=1452620432)||||
 |Wolfenstein 3D|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Wolf3D/bin)||[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Wolf3D/src)||
