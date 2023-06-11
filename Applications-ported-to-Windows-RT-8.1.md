@@ -62,7 +62,6 @@ If you want your application to be added to [the list of applications ported to 
 |App|D1|D2|Source|Info|
 |---|:---:|:---:|:---:|---|
 |Chromium B.S.U 0.9|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/ChromiumBSU/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ChromiumBSU/src/chromiumBSU_0.9_arm_src.7z)||
-|EasyRPG|[Download](https://www21.zippyshare.com/d/lmHfZB5O/25497/EasyRPG.zip)||||
 |ioQuake 3|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ioQuake3/bin/ioquake3.ARM.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ioQuake3/src/ioq3.7z)||
 |Nethack 3.4.3|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3512861&d=1445342789)||||
 |OpenTTD 1.7.2|[Download](https://forum.xda-developers.com/devdb/project/dl/?id=28782&task=get)||||
