@@ -40,7 +40,7 @@ If you want your application to be added to [the list of applications ported to 
 ## EMULATORS
 |App|D1|D2|Source|Info|
 |---|:---:|:---:|:---:|---|
-|Bochs. x86 Emulator 2.6|[Download](https://www70.zippyshare.com/d/ZfzUVZfW/68/bochs.zip)|||No network support.|
+|Bochs. x86 Emulator 2.6|[Download](https://megaup.net/3WHKD/bochs.zip)|||No network support.|
 |DeSmuME 0.9.11|[Download](https://www70.zippyshare.com/d/U7XOFjMl/945/DeSmuME_2.zip)||||
 |DMGBoy 2.0|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/DmgBoy/bin)||||
 |DOSBox 0.74|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3603143&d=1452258344)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/dosbox/0.74/bin/dosbox.zip)|||
