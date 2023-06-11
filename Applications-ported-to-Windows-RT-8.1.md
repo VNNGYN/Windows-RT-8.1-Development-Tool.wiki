@@ -76,7 +76,7 @@ If you want your application to be added to [the list of applications ported to 
 |---|:---:|:---:|:---:|---|
 |Brain**** IDE|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3670344&d=1457122628)||||
 |PascalABC.NET 3.0 BUILD 1092|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3570688&d=1449687228)||||
-|Quicksharp 2.0.0.26942|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3610162&d=1452790096)|||No support for sln-files.|
+|Quicksharp 2.0.0.26942|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3610162&d=1452790096)|||No support for SLN files.|
 
 ## INTERNET
 **NOTE:** We don't recommend web browsers other than Internet Explorer due to security vulnerabilities.
