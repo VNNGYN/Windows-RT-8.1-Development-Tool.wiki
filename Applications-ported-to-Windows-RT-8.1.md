@@ -98,7 +98,6 @@ If you want your application to be added to [the list of applications ported to 
 |Lua 5.2.2|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Lua/5.2.2/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Lua/5.2.2/src/lua-5.2.2_arm_src.7z)||
 |Perl 5.12.4|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Perl/Perl_5.12.4_arm.7z)||||
 |Pforth 27 LE|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3533553&d=1446851435)||||
-|Python 2.7.3|[Download](https://www82.zippyshare.com/d/dWGOJIx2/27815/Python_2.7.zip)||||
 
 ## LIBRARIES
 |App|D1|D2|Source|Info|
