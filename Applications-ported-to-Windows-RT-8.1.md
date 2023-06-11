@@ -64,7 +64,6 @@ If you want your application to be added to [the list of applications ported to 
 |Chromium B.S.U 0.9|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/ChromiumBSU/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ChromiumBSU/src/chromiumBSU_0.9_arm_src.7z)||
 |ioQuake 3|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ioQuake3/bin/ioquake3.ARM.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/ioQuake3/src/ioq3.7z)||
 |Nethack 3.4.3|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3512861&d=1445342789)||||
-|OpenTTD 1.7.2|[Download](https://forum.xda-developers.com/devdb/project/dl/?id=28782&task=get)||||
 |PrBoom 2|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/prboom2/bin/prboom.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/prboom2/src/prboom2_arm.7z)||
 |Return to Castle Wolfenstein|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/RTCW/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/RTCW/src/RTCW-SP-GPL_arm.7z)||
 |ScummVM 1.7.0|[Download](https://forum.xda-developers.com/attachment.php?attachmentid=4437138&d=1520177089)|||Read the application information [here](https://forum.xda-developers.com/showpost.php?p=75770071&postcount=594).|
