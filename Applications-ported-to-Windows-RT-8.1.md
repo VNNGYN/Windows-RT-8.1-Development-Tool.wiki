@@ -47,7 +47,7 @@ If you want your application to be added to [the list of applications ported to 
 |Mini vMac|[Download](https://github.com/friedkiwi/minivmac/releases)|||Go to [the GitHub page of this project](https://github.com/friedkiwi/minivmac)|
 |Snes9x 1.53|[Download](https://megaup.net/1UPo7/snes9x_1.53_arm.zip)|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/snes9x/1.53/bin)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/snes9x/1.53/src/snes9x-1.53-src_arm.7z)|Some features are disabled.|
 |Wabbitemu 1.6.11.28|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3569378&d=1449595792) [TI84Plus OS255](http://forum.xda-developers.com/attachment.php?attachmentid=3773568&d=1465151924)|||When it asks to update, click ''No''.|
-|Win86emu 0.6|[Download](https://forum.xda-developers.com/attachment.php?attachmentid=3525845&d=1446297593)|||Read the installation instructions [here](https://forum.xda-developers.com/windows-8-rt/rt-development/win86emu-0-6-windows-rt-8-1-t3237587).|
+|Win86emu 0.6|[Download](https://megaup.net/3gKju/x86node.zip)|||Read the installation instructions [here](https://forum.xda-developers.com/windows-8-rt/rt-development/win86emu-0-6-windows-rt-8-1-t3237587).|
 
 ## ENTERTAINMENT
 |App|D1|D2|Source|Info|
