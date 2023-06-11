@@ -112,7 +112,7 @@ If you want your application to be added to [the list of applications ported to 
 |CryptoAlbum.NET 0.7.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3639647&d=1455021946)||||
 |Disk Space Analyzer|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3589228&d=1451137065)||||
 |Environment Variables Manager 1.4 RC1|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3713040&d=1460216602)||||
-|FastCopy 2.11|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3540074&d=1447358684)||||
+|FastCopy 2.11|[Download](https://megaup.net/1UPqq/FastCopy211.zip)||||
 |FreeSQL 0.0.0|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3581131&d=1450456112)||||
 |FileZilla 3.0.1|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3512292&d=1445290594)|||No support for encrypted protocols, only plain FTP.|
 |FileZilla 3.6.0.2|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Filezilla/3.6.0.2/bin/FileZilla.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Filezilla/3.6.0.2/src/filezilla_3.6.0.2_src_arm.7z)||
