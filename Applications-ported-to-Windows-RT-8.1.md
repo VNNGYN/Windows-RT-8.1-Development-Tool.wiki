@@ -138,4 +138,4 @@ If you want your application to be added to [the list of applications ported to 
 |WinMerge 2.12.4.0|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3620537&d=1453640071)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/WinMerge/2.12.4/bin/WinMerge.zip)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/WinMerge/2.12.4/src/WinMerge-2.12.4-src_arm.7z)||
 |WinQuake 1.0|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/WinQuake/1.0/bin/WinQuake.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/WinQuake/1.0/src/WinQuake_1.0_arm.7z)||
 |VirtuaWin 4.4|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/VirtuaWin/4.4/bin/VirtuaWin.zip)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/VirtuaWin/4.4/src/VirtuaWin_4.4_arm.7z)||
-|VueScan 9.6.06|[Download](https://www.hamrick.com/files/vuea3296.exe)||||
+|VueScan 9.7.73|[Download](https://www.hamrick.com/oldfiles/vuea3297.exe)||||
