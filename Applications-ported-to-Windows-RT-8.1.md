@@ -87,7 +87,7 @@ If you want your application to be added to [the list of applications ported to 
 |Fossil SCM 1.26|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/FossilSCM/1.26/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/FossilSCM/1.26/src/fossil-src-20130618210923_arm.7z)||
 |Freeflex 1.1B|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3653886&d=1456019888)||||
 |Halite V0.3.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3735098&d=1462003913)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Halite/0.3.4/bin/Halite.exe)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Halite/0.3.4/src/Halite.0_3_4.src.7z)|Magnet links may not work.|
-|QupZilla 1.4.3|[Download](https://www70.zippyshare.com/d/j5gH3P5i/121/qupzilla_1.4.3_arm.zip)|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/QupZilla/1.4.3/bin/qupzilla.zip)||HTTPS is unsupported.|
+|QupZilla 1.4.3|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/QupZilla/1.4.3/bin/qupzilla.zip)|||HTTPS is unsupported.|
 |Trojita 0.2.9|[Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/bfosterjr/windowsrtdev/tree/master/apps/Trojita/0.2.9/bin)||[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/Trojita/0.2.9/src/trojita-0.2.9_src_arm.7z)||
 |Weebies 3 Cube BETA|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3607788&d=1452618756)||||
 
