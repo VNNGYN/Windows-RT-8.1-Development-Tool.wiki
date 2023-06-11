@@ -102,7 +102,7 @@ If you want your application to be added to [the list of applications ported to 
 ## LIBRARIES
 |App|D1|D2|Source|Info|
 |---|:---:|:---:|:---:|---|
-|SDL 1.2.15|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3661077&d=1456501140)||||
+|SDL 1.2.15|[Download](https://megaup.net/2AMSa/SDL.zip)||||
 |SDL 2.0.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3640941&d=1455115834)||||
 
 ## UTILITIES
