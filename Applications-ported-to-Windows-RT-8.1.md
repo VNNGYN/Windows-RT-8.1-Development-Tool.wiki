@@ -108,7 +108,6 @@ If you want your application to be added to [the list of applications ported to 
 |App|D1|D2|Source|Info|
 |---|:---:|:---:|:---:|---|
 |7-Zip 15.14|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/7zip/15.14/7zip_15.14_arm.zip)||||
-|Audacity 2.0.2|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3689926&d=1458481400)|||Download LAME to export MP3s. Download LAME [here](http://forum.xda-developers.com/attachment.php?attachmentid=3690261&d=1458496572). When Audacity asks to locate lame_enc.dll, find libmp3lame.dll instead.|
 |Computer ID 2.0.0.0|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3580001&d=1450371873)||||
 |Create Synchronicity 6 R1696|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3536794&d=1447115097)|||If you want to read up on the program, click [here](http://synchronicity.sourceforge.net).|
 |CryptoAlbum.NET 0.7.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3639647&d=1455021946)||||
