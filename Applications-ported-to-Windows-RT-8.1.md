@@ -108,6 +108,8 @@ If you want your application to be added to [the list of applications ported to 
 |App|D1|D2|Source|Info|
 |---|:---:|:---:|:---:|---|
 |7-Zip 15.14|[Download](https://github.com/bfosterjr/windowsrtdev/raw/master/apps/7zip/15.14/7zip_15.14_arm.zip)||||
+|7-Zip 22.00|[Download](https://7-zip.org/a/7z2200-arm.exe)|||It is unclear whether this build is signed.|
+|7-Zip 22.01|[Download](https://7-zip.org/a/7z2201-arm.exe)|||It is unclear whether this build is signed.|
 |Create Synchronicity 6 R1696|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3536794&d=1447115097)|||If you want to read up on the program, click [here](http://synchronicity.sourceforge.net).|
 |CryptoAlbum.NET 0.7.4|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3639647&d=1455021946)||||
 |Disk Space Analyzer|[Download](http://forum.xda-developers.com/attachment.php?attachmentid=3589228&d=1451137065)||||
